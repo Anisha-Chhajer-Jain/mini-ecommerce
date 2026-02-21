@@ -2,9 +2,9 @@ import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { CartProvider } from './context/CartContext';
 import Navbar from './components/Navbar';
-import Products from './pages/Products';
-import Cart from './pages/Cart';
-import About from './pages/About';
+// import Products from './pages/Products';
+// import Cart from './pages/Cart';
+// import About from './pages/About';
 import './App.css';
 
 function App() {
